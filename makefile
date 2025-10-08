@@ -15,8 +15,8 @@ RED    = \033[0;31m
 RESET  = \033[0m
 
 # Directories
-MANDATORY_DIR = pipex_mandatory
-BONUS_DIR     = pipex_bonus
+MANDATORY_DIR = mandatory
+BONUS_DIR     = bonus
 
 # Sources
 MANDATORY_SRC = $(MANDATORY_DIR)/src/pipex.c \
