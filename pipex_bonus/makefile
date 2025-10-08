@@ -6,7 +6,7 @@ INC_DIR = ../includes/minilib
 LIBFT_DIR = ../includes/minilib
 
 # Source files (empty for now, add as you go)
-SRC = $(SRC_DIR)/pipex_bonus.c $(SRC_DIR)/utils_bonus.c $(SRC_DIR)/spawn_childs.c \
+SRC = $(SRC_DIR)/pipex_bonus.c $(SRC_DIR)/utils_bonus.c $(SRC_DIR)/spawn_childs_bonus.c \
 
 # Objects
 OBJ = $(SRC:.c=.o)

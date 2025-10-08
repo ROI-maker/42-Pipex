@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   spawn_childs.c                                     :+:      :+:    :+:   */
+/*   spawn_childs_bonus.c                               :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sclaeys <sclaeys@student.42.fr>            +#+  +:+       +#+        */
+/*   By: sclaeys <sclaeys@student.s19.be>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/28 14:23:59 by sclaeys           #+#    #+#             */
-/*   Updated: 2025/09/29 16:21:51 by sclaeys          ###   ########.fr       */
+/*   Updated: 2025/10/08 19:45:28 by sclaeys          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,6 +77,7 @@ void	spawn_children(t_ctx *ctx, int i)
 		else
 			setup_middle_child(ctx, i);
 		close_unused_pipes(ctx->argc - 3, ctx->pipes, i);
+		free(ctx->pipes);
 		execute_cmd(ctx->argv[i + 2], ctx->env);
 	}
 	else

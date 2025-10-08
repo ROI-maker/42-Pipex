@@ -6,7 +6,7 @@
 /*   By: sclaeys <sclaeys@student.s19.be>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/25 23:29:17 by sclaeys           #+#    #+#             */
-/*   Updated: 2025/09/28 13:49:09 by sclaeys          ###   ########.fr       */
+/*   Updated: 2025/10/08 19:14:40 by sclaeys          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -90,5 +90,8 @@ int	main(int argc, char **argv, char **env)
 	if (pid == 0)
 		child(argv, pipe_fd, env);
 	else
+	{
+		wait(NULL);
 		parent(argv, pipe_fd, env);
+	}
 }
