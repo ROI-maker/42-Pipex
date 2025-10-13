@@ -6,7 +6,7 @@
 /*   By: sclaeys <sclaeys@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/25 21:22:07 by sclaeys           #+#    #+#             */
-/*   Updated: 2025/09/29 16:13:07 by sclaeys          ###   ########.fr       */
+/*   Updated: 2025/10/13 15:21:17 by sclaeys          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,14 +16,14 @@
 # include "../includes/minilib/libft.h"
 # include "../includes/minilib/ft_printf/ft_printf.h"
 
-# include <stdio.h>			// perror
+# include <stdio.h>
 # include <stdlib.h>
-# include <unistd.h>		// fork, pipe, dup2, execve, access
-# include <fcntl.h>			// open, O_RDONLY, O_CREAT, O_WRONLY, O_TRUNC
-# include <sys/wait.h>		// wait, waitpid
-# include <sys/types.h>		// pid_t
-# include <string.h>		// strerror
-# include <errno.h>			// errno
+# include <unistd.h>
+# include <fcntl.h>
+# include <sys/wait.h>
+# include <sys/types.h>
+# include <string.h>
+# include <errno.h>
 
 //utils.c
 void	error_exit(int ft_error);
